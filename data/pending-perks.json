@@ -1,1 +1,33 @@
-[]
+[
+ {
+  "side": "killer",
+  "owner": "The .All",
+  "perks": [
+   {
+    "name": "Gaining Steam",
+    "tags": [
+     "haste"
+    ]
+   },
+   {
+    "name": "Hex: Eye for an Eye",
+    "tags": [
+     "hex",
+     "totems",
+     "antiblind"
+    ]
+   },
+   {
+    "name": "One-Track Mind",
+    "tags": [
+     "obsession",
+     "hook",
+     "aura",
+     "tracking"
+    ]
+   }
+  ],
+  "release": null,
+  "issue": 5
+ }
+]
